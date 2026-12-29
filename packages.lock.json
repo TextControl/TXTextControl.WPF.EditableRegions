@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "dependencies": {
+    "net10.0-windows7.0": {
+      "TXTextControl.TextControl.WPF.SDK": {
+        "type": "Direct",
+        "requested": "[34.0.5, )",
+        "resolved": "34.0.5",
+        "contentHash": "1PPTuarQyfZwHHBS9j96NlJf/Z0Caoubz57WhfsdrVEJewUPktwLjQtjZxIaAbVstWmhwojgwt9krN/2wi++Jw=="
+      },
+      "blogscreenshots.core": {
+        "type": "Project"
+      }
+    }
+  }
+}
