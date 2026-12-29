@@ -243,7 +243,8 @@ public partial class MainWindow : CampaignWindow
         RestoreSections();
         Recover();
         ShowWorkflow();
-        GoRegion(OpinionId);
+        Editor.Select(0, 0);
+        Editor.ScrollLocation = new System.Windows.Point(0, 0);
     })];
     public override async Task RunChecks()
     {
